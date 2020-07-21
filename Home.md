@@ -1,0 +1,1 @@
+RedStone AltCoin based on Avrio and CryptoNote
